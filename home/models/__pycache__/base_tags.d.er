@@ -1,0 +1,23 @@
+##[pylyzer] failed /home/zerorange/project/buhotech/home/models/base_tags.py 1778127665 902
+.___v_desugar_1: Never
+.models: Never
+.___v_desugar_2: Never
+.register_snippet: Never
+.___v_desugar_3: Never
+.Image: Never
+.___v_desugar_4: Never
+.FieldPanel: Never
+.InlinePanel: Never
+.___v_desugar_5: Never
+.ClusterableModel: Never
+.Footer: ClassType
+.Footer <: Never
+
+.Header: ClassType
+.Header <: Never
+.Header.logo: Never
+.Header.name: Never
+.Header.service_name: Never
+.Header.panels: global::List!(Never, 4)
+.Header.__str__: (self: base_tags.Header) -> Never
+

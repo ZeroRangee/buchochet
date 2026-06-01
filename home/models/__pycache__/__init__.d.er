@@ -1,0 +1,12 @@
+##[pylyzer] failed /home/zerorange/project/buhotech/home/models/__init__.py 1778120687 181
+.___v_desugar_1 = pyimport "page"
+.page = pyimport "page"
+.HomePage: {page.HomePage}
+.___v_desugar_2 = pyimport "base_tags"
+.base_tags = pyimport "base_tags"
+.Header: {base_tags.Header}
+.Footer: {base_tags.Footer}
+.___v_desugar_3 = pyimport "social_media"
+.social_media = pyimport "social_media"
+.SocialMedia: {social_media.SocialMedia}
+.__all__: global::Tuple([{"HomePage"}, {"Header"}, {"Footer"}, {"SocialMedia"}])

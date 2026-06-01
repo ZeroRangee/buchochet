@@ -1,0 +1,13 @@
+##[pylyzer] failed /home/zerorange/project/buhotech/home/models/social_media.py 1778120427 716
+.___v_desugar_1: Never
+.models: Never
+.___v_desugar_2: Never
+.ParentalKey: Never
+.SocialMedia: ClassType
+.SocialMedia <: Never
+.SocialMedia.name: Never
+.SocialMedia.logo: Never
+.SocialMedia.url: Never
+.SocialMedia.header: Never
+.SocialMedia.__str__: (self: social_media.SocialMedia) -> Never
+

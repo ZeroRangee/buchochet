@@ -1,0 +1,11 @@
+##[pylyzer] failed /home/zerorange/project/buhotech/home/templatetags/base_tags.py 1778137072 645
+.___v_desugar_1: Never
+.Header: Never
+.Footer: Never
+.___v_desugar_2: Never
+.template: Never
+.___v_desugar_3: Never
+.Prefetch: Never
+.register: Never
+.header_tag: |V: Type|(context: global::Indexable(Obj, V)) -> global::Dict!({{"request"}: V, {"header"}: Never})
+.footer_tag: |V: Type|(context: global::Indexable(Obj, V)) -> global::Dict!({{"request"}: V, {"footer"}: Never})

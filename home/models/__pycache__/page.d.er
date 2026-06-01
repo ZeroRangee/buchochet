@@ -1,0 +1,8 @@
+##[pylyzer] failed /home/zerorange/project/buhotech/home/models/page.py 1777220718 95
+.___v_desugar_1: Never
+.models: Never
+.___v_desugar_2: Never
+.Page: Never
+.HomePage: ClassType
+.HomePage <: Never
+
